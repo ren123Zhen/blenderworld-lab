@@ -1,0 +1,444 @@
+{
+  "runs": [
+    {
+      "id": "E01",
+      "recordLabel": "配置1",
+      "model": "DeepSeek-V4.1-Flash",
+      "family": "DeepSeek",
+      "harness": "Claude Code",
+      "version": "2.1.220",
+      "api": "中转",
+      "score": 80.3125,
+      "rubric": 90.625,
+      "visual": 70.0,
+      "generation": 2606,
+      "evaluation": 1162,
+      "tools": 81,
+      "steps": 82,
+      "timing": "墙钟耗时",
+      "image": "assets/e01-original.webp",
+      "size": [
+        1280,
+        720
+      ],
+      "download": "downloads/e01-original.png",
+      "highresImage": "assets/e01-highres.webp",
+      "highresSize": [
+        3840,
+        2160
+      ],
+      "highresDownload": "downloads/e01-highres.png",
+      "notes": [
+        "首次端到端测试；原始提交图为 1280 × 720，网页中的 4K 图为后续重渲染。",
+        "评审将分辨率细则判为通过，尽管日志称 1280 × 720 为 full HD；保留原评分，不作人工修正。",
+        "记录中的人工观察：中央标志字母有误、图标错位，显示屏的镜面反射缺失。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#FRHKdNRVWoF6KSxp758cJgaNnjg",
+      "evaluationDevice": "GPU 审计 / 报告有冲突"
+    },
+    {
+      "id": "E02",
+      "recordLabel": "配置2",
+      "model": "DeepSeek-V4.1-Flash",
+      "family": "DeepSeek",
+      "harness": "DSH",
+      "version": "0.2.2-rc.1",
+      "api": "中转",
+      "score": 89.375,
+      "rubric": 100.0,
+      "visual": 78.75,
+      "generation": 9037.0,
+      "evaluation": 1838.0,
+      "tools": 328,
+      "steps": 325,
+      "timing": "墙钟耗时",
+      "image": "assets/e02-original.webp",
+      "size": [
+        1800,
+        2400
+      ],
+      "download": "downloads/e02-original.png",
+      "highresImage": "assets/e02-highres.webp",
+      "highresSize": [
+        2880,
+        3840
+      ],
+      "highresDownload": "downloads/e02-highres.png",
+      "notes": [
+        "与 E01 使用相同任务输入和生成模型别名，改用 DSH 0.2.2-rc.1。",
+        "任务细则全通过；生成耗时明显增加。",
+        "500 模型步骤上限为本地预算，并非已证实的 benchmark 统一规则。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#MGq4dycXroIjxvxqkiqcRkNenVg",
+      "evaluationDevice": "CPU"
+    },
+    {
+      "id": "E03",
+      "recordLabel": "配置3",
+      "model": "GPT-6-Astra",
+      "family": "Astra",
+      "harness": "Claude Code",
+      "version": "2.1.220",
+      "api": "中转",
+      "score": 78.75,
+      "rubric": 81.25,
+      "visual": 76.25,
+      "generation": 838.0,
+      "evaluation": 959.0,
+      "tools": 61,
+      "steps": null,
+      "timing": "墙钟耗时",
+      "image": "assets/e03-original.webp",
+      "size": [
+        3000,
+        2300
+      ],
+      "download": "downloads/e03-original.png",
+      "highresImage": "assets/e03-highres.webp",
+      "highresSize": [
+        3840,
+        2944
+      ],
+      "highresDownload": "downloads/e03-highres.png",
+      "notes": [
+        "生成模型改为 GPT-6-Astra，Harness 为 Claude Code。",
+        "本次视觉质量分高于 E01，但任务细则分较低；不能只看模型名称推断效果。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#K3Vrd1wk6oGCXVx6wkVcH32ynsc",
+      "evaluationDevice": "GPU"
+    },
+    {
+      "id": "E04",
+      "recordLabel": "配置4",
+      "model": "GPT-6-Astra",
+      "family": "Astra",
+      "harness": "Codex CLI",
+      "version": "0.147.0",
+      "api": "中转",
+      "score": 90.0,
+      "rubric": 100.0,
+      "visual": 80.0,
+      "generation": 607.0,
+      "evaluation": 1355.0,
+      "tools": 35,
+      "steps": null,
+      "timing": "墙钟耗时",
+      "image": "assets/e04-original.webp",
+      "size": [
+        2800,
+        2200
+      ],
+      "download": "downloads/e04-original.png",
+      "highresImage": "assets/e04-highres.webp",
+      "highresSize": [
+        3840,
+        3017
+      ],
+      "highresDownload": "downloads/e04-highres.png",
+      "notes": [
+        "本组实验中生成最快：10 分 07 秒，35 次工具调用。",
+        "Astra 在 Codex 下的结果优于它在另外两种 Harness 下的本次结果。",
+        "Codex 当时未内置 Astra 元数据；结果记录保留原运行配置。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#UBz2d0fUioxWQTxB42icAoAKnuf",
+      "evaluationDevice": "CPU"
+    },
+    {
+      "id": "E05",
+      "recordLabel": "配置5",
+      "model": "GPT-6-Astra",
+      "family": "Astra",
+      "harness": "DSH",
+      "version": "0.2.2-rc.1",
+      "api": "中转",
+      "score": 77.5,
+      "rubric": 81.25,
+      "visual": 73.75,
+      "generation": 779.0,
+      "evaluation": 1562.0,
+      "tools": 39,
+      "steps": 36,
+      "timing": "墙钟耗时",
+      "image": "assets/e05-original.webp",
+      "size": [
+        2600,
+        1900
+      ],
+      "download": "downloads/e05-original.png",
+      "highresImage": "assets/e05-highres.webp",
+      "highresSize": [
+        3840,
+        2806
+      ],
+      "highresDownload": "downloads/e05-highres.png",
+      "notes": [
+        "Astra + DSH 的单次对照实验。",
+        "生成快，但部分任务细则未通过；不等同于完整 benchmark 排名。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#J0Z8d6NgooxkEHx1eMjcI0eCnwh",
+      "evaluationDevice": "CPU"
+    },
+    {
+      "id": "E06",
+      "recordLabel": "配置6",
+      "model": "DeepSeek-V4.1-Flash",
+      "family": "DeepSeek",
+      "harness": "Codex CLI",
+      "version": "0.147.0",
+      "api": "中转 · 跨服务商续跑",
+      "score": 72.5,
+      "rubric": 81.25,
+      "visual": 63.75,
+      "generation": 11827.578402458192,
+      "evaluation": 973.0,
+      "tools": 546,
+      "steps": null,
+      "timing": "有效耗时估算",
+      "image": "assets/e06-original.webp",
+      "size": [
+        3200,
+        2000
+      ],
+      "download": "downloads/e06-original.png",
+      "highresImage": null,
+      "highresSize": null,
+      "highresDownload": null,
+      "notes": [
+        "经历 HTTP 429、API 服务商切换、图像无损压缩和上下文压缩适配。",
+        "累计工具调用上限从本地设置的 500 次放宽到 2,000 次，最终完成于 546 次。",
+        "有效生成耗时已扣除故障等待、暂停和适配；早期区间为日志估算，与其他运行的墙钟耗时口径不同。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#ZBDGdIEhboKEHlxu9nvch72WnUe",
+      "evaluationDevice": "未核对"
+    },
+    {
+      "id": "E07",
+      "recordLabel": "配置2-2",
+      "model": "DeepSeek-V4.1-Flash-1017",
+      "family": "DeepSeek",
+      "harness": "DSH",
+      "version": "0.2.2-rc.1",
+      "api": "官方直连",
+      "score": 91.25,
+      "rubric": 100.0,
+      "visual": 82.5,
+      "generation": 4379.0,
+      "evaluation": 1029.0,
+      "tools": 227,
+      "steps": 218,
+      "timing": "墙钟耗时",
+      "image": "assets/e07-original.webp",
+      "size": [
+        3840,
+        2160
+      ],
+      "download": "downloads/e07-original.png",
+      "highresImage": "assets/e07-highres.webp",
+      "highresSize": [
+        7680,
+        4320
+      ],
+      "highresDownload": "downloads/e07-8k.jpg",
+      "notes": [
+        "直接连接官方 API，请求名 deepseek-flash；官方文档映射为 V4.1-Flash-1017。",
+        "225 次官方 API 请求，无 HTTP 或连接错误；沿用 E02 的 DSH 参数与输入。",
+        "旧中转站快照不能核实；两次结果不能被视为只改变服务商的严格对照。",
+        "8K PNG 为评测结束后的独立重渲染，未用于本次评分。"
+      ],
+      "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg#EpVadx93JoRNVVxqSGDcmJhcnhf",
+      "evaluationDevice": "GPU"
+    }
+  ],
+  "task": "bw_0006",
+  "judge": "gpt-5.6-terra",
+  "reference": "assets/reference.webp",
+  "referenceSize": [
+    1246,
+    1520
+  ],
+  "prompt": "I'm putting together a booth concept for a client — a Canadian Space Agency stand with a space-capsule theme — that goes to the organizers next week, so the spatial scale and flow really need to convince them. Please follow the layout in this photo closely: on one side a red vertical pillar-panel (white maple-leaf and star emblems, the Canada wordmark), a flat screen showing the agency logo on the central wall, and on the other side metallic-gray hull paneling with rivets, recessed seams and stiffeners plus a big hatch/porthole revealing a lunar surface and rover; a dark suspended ceiling with surface-mounted floodlights and edge light strips, and a white floor. The materials should read distinctly — brushed matte metal panels, satin-lacquer red pillar, a self-lit screen, matte floor — lit with area lights plus screen glow for a cool high-tech feel. The main thing is that the hull panels and hatch stay clear and don't get buried by lighting or clutter, with believable overall proportions; estimate any unstated booth dimensions to typical specs. Set a perspective camera slightly off the booth front, render a high-res PNG in Cycles, and keep the .blend so I can retweak the angle later.",
+  "source": "https://kcn17b3nldj6.feishu.cn/wiki/MylKw5oN1iALVckjG7IcrxpbnWg",
+  "sourceTitle": "BlenderWorld 实验记录（11-19）",
+  "sourceRevision": 264,
+  "experimentDates": "2026.11.15 — 11.17",
+  "snapshotDate": "2026-11-17",
+  "sourceTables": [
+    {
+      "sheet": "4r0RHY",
+      "range": "A1:C8",
+      "csv": "[row=1] 指标,之前：中转站,本次：官方 API\n[row=2] 生成耗时,2小时30分37秒,1小时12分59秒\n[row=3] 评测耗时,30分38秒,17分09秒\n[row=4] 模型步骤数,325,218\n[row=5] 工具调用数,328,227\n[row=6] 总分,89.375,91.25\n[row=7] 任务细则加权分,100,100\n[row=8] 视觉质量分,78.75,82.5"
+    },
+    {
+      "sheet": "6Wzp0J",
+      "range": "A1:D6",
+      "csv": "[row=1] 指标,Claude Code 2.1.220,Codex 0.147.0,DSH 0.2.2-rc.1\n[row=2] 总分,78.75,90,77.5\n[row=3] 任务细则加权分,81.25,100,81.25\n[row=4] 视觉质量分,76.25,80,73.75\n[row=5] 生成耗时,13分58秒,10分7秒,12分59秒\n[row=6] 评测耗时,15分59秒,22分35秒,26分2秒"
+    },
+    {
+      "sheet": "a1HHGA",
+      "range": "A1:C5",
+      "csv": "[row=1] 阶段,总耗时,其中 API 调用耗时\n[row=2] DeepSeek 生成,43分26秒,30分43秒，约71%\n[row=3] 评测：多视角渲染智能体,6分38秒,4分35秒\n[row=4] 评测：结构评审智能体,10分53秒,9分07秒\n[row=5] 评测：视觉评分,1分49秒,未单独统计"
+    },
+    {
+      "sheet": "KcwbVi",
+      "range": "A1:C6",
+      "csv": "[row=1] 指标,Claude Code 2.1.220,DSH 0.2.2-rc.1\n[row=2] 总分,80.3125,89.375\n[row=3] 任务细则加权分,90.625,100\n[row=4] 视觉质量分,70,78.75\n[row=5] 生成耗时,43分26秒,2小时30分37秒\n[row=6] 评测耗时,19分22秒,30分38秒"
+    },
+    {
+      "sheet": "mxsVyg",
+      "range": "A1:B4",
+      "csv": "[row=1] 评分项,结果\n[row=2] 任务细则加权分（通过 10/11 项）,90.625\n[row=3] 视觉质量分,70\n[row=4] 最终分数,80.3125 / 100"
+    },
+    {
+      "sheet": "mzJGjA",
+      "range": "A1:D6",
+      "csv": "[row=1] 指标,DeepSeek + Claude Code,DeepSeek + DSH,Astra + Claude Code\n[row=2] 总分,80.3125,89.375,78.75\n[row=3] 任务细则加权分,90.625,100,81.25\n[row=4] 视觉质量分,70,78.75,76.25\n[row=5] 生成耗时,43分26秒,2小时30分37秒,13分58秒\n[row=6] 评测耗时,19分22秒,30分38秒,15分59秒"
+    },
+    {
+      "sheet": "OdAoQh",
+      "range": "A1:C6",
+      "csv": "[row=1] 指标,Astra + Claude Code 2.1.220,Astra + Codex 0.147.0\n[row=2] 总分,78.75,90\n[row=3] 任务细则加权分,81.25,100\n[row=4] 视觉质量分,76.25,80\n[row=5] 生成耗时,13分58秒,10分7秒\n[row=6] 评测耗时,15分59秒,22分35秒"
+    },
+    {
+      "sheet": "raGEPC",
+      "range": "A1:B7",
+      "csv": "[row=1] 指标,结果\n[row=2] 总分,72.5\n[row=3] 任务细则加权分,81.25\n[row=4] 视觉质量分,63.75\n[row=5] 累计工具调用,546 次\n[row=6] 有效生成耗时,约 3 小时 17 分钟\n[row=7] 评测耗时,16 分 13 秒"
+    },
+    {
+      "sheet": "uAxWTC",
+      "range": "A1:B3",
+      "csv": "[row=1] 分数,评审方式\n[row=2] 任务细则加权分：90.625,结构评审智能体检查 Blender 工程，负责 8 项细则；视觉评审读取图片，负责另外 3 项。共通过 10/11 项，再按权重计算。\n[row=3] 视觉质量分：70.0,视觉评审对场景还原、物理合理性、样式颜色、真实感、布局、比例、光照材质、完整性这 8 个维度打分，取平均并换算到百分制。"
+    }
+  ],
+  "apiComparison": {
+    "task_id": "bw_0006",
+    "baseline": {
+      "endpoint": "previous relay via local LiteLLM adapter",
+      "score": 89.375,
+      "rubric_score": 100,
+      "visual_score": 78.75,
+      "generation_seconds": 9037,
+      "evaluation_seconds": 1838,
+      "steps": 325,
+      "tool_calls": 328,
+      "image_size": [
+        1800,
+        2400
+      ],
+      "evaluation_render_devices": [
+        "CPU"
+      ]
+    },
+    "official": {
+      "endpoint": "https://api.deepseek.com/anthropic",
+      "request_model": "deepseek-flash",
+      "documented_snapshot": "DeepSeek-V4.1-Flash-1017",
+      "score": 91.25,
+      "rubric_score": 100.0,
+      "visual_score": 82.5,
+      "generation_seconds": 4379.0,
+      "evaluation_seconds": 1029.0,
+      "steps": 218,
+      "tool_calls": 227,
+      "image_size": [
+        3840,
+        2160
+      ],
+      "evaluation_render_devices": [
+        "GPU"
+      ],
+      "http_errors": 0,
+      "transport_errors": 0,
+      "api_requests": 225
+    },
+    "deltas": {
+      "generation_seconds_saved": 4658.0,
+      "generation_time_reduction_percent": 51.54365386743388,
+      "score_points": 1.875,
+      "visual_score_points": 3.75,
+      "evaluation_seconds_saved": 809.0
+    },
+    "visual_dimensions": {
+      "baseline": [
+        {
+          "id": "scene_fidelity",
+          "score": 8
+        },
+        {
+          "id": "physics",
+          "score": 8
+        },
+        {
+          "id": "style_color",
+          "score": 8
+        },
+        {
+          "id": "realism",
+          "score": 7
+        },
+        {
+          "id": "layout_spatial",
+          "score": 8
+        },
+        {
+          "id": "proportion_scale",
+          "score": 8
+        },
+        {
+          "id": "lighting_material",
+          "score": 7
+        },
+        {
+          "id": "completeness",
+          "score": 9
+        }
+      ],
+      "official": [
+        {
+          "id": "scene_fidelity",
+          "score": 8
+        },
+        {
+          "id": "physics",
+          "score": 9
+        },
+        {
+          "id": "style_color",
+          "score": 8
+        },
+        {
+          "id": "realism",
+          "score": 8
+        },
+        {
+          "id": "layout_spatial",
+          "score": 8
+        },
+        {
+          "id": "proportion_scale",
+          "score": 8
+        },
+        {
+          "id": "lighting_material",
+          "score": 8
+        },
+        {
+          "id": "completeness",
+          "score": 9
+        }
+      ]
+    },
+    "limitations": [
+      "Prior gateway model snapshot cannot be independently verified",
+      "Single run per endpoint; stochastic variation and agent-selected rendering workload affect timing",
+      "Local 500 model-step and eight-hour limits retained from prior DSH run; not claimed as benchmark rules",
+      "Evaluation elapsed time also depends on evaluator-selected CPU/GPU rendering; baseline used CPU, this run used GPU, so evaluation speedup is not a generation API effect.",
+      "Rendered image resolution/composition and generated scene differ between runs; end-to-end runtime is not a fixed-workload API benchmark.",
+      "Model response wait estimates include harness overhead; prompt/output lengths and step counts differ."
+    ],
+    "timing_exclusions": {
+      "generation_api_failure_seconds": 0,
+      "setup_and_smoke_excluded": true,
+      "normal_generation_and_render_wait_counted": true
+    }
+  }
+}
